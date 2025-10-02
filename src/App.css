@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html,
+body {
+    font-family: "Inter", sans-serif;
+    background: #FFF7ED;
+}
+
+/* layout */
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+main {
+    height: calc(100vh - 175px);
+}
+
+/* header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2em;
+    height: 100px;
+}
+
+header>a.logo {
+    text-decoration: none;
+    color: #000000;
+    font-size: 1.75rem;
+    font-weight: 900;
+}
+
+header nav {
+    display: flex;
+    gap: 1.5em;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #4D4D4D;
+    font-weight: 600;
+}
+
+/* Home page */
+.home-page {
+    color: #FFFFFF;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.3)), url('./assets/images/home-hero.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home-page .hero .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1em;
+}
+
+.home-page .hero h1 {
+    font-size: 3rem;
+    padding-bottom: 1em;
+}
+
+.home-page .hero p {
+    line-height: 1.5;
+    padding-bottom: 1.5em;
+}
+
+.home-page .hero .find-van-btn {
+    text-decoration: none;
+    color: inherit;
+    background: #FF8C38;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1em;
+    border-radius: 5px;
+}
+
+
+/* Footer */
+footer {
+    background: #252525;
+    color: #AAAAAA;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
