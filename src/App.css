@@ -18,9 +18,9 @@ body {
     margin: 0 auto;
 }
 
-main {
+/* main {
     height: calc(100vh - 175px);
-}
+} */
 
 /* header */
 header {
@@ -51,6 +51,7 @@ header nav a {
 
 /* Home page */
 .home-page {
+    height: calc(100vh - 175px);
     color: #FFFFFF;
     background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.3)), url('./assets/images/home-hero.png');
     background-repeat: no-repeat;
@@ -89,6 +90,56 @@ header nav a {
     border-radius: 5px;
 }
 
+/* About Page */
+.about-page {
+    color: #161616;
+}
+
+.about-page .container {
+    padding: 0 1em;
+}
+
+.about-page .about-hero {
+    height: 500px;
+    width: 100%;
+    background-image: url('./assets/images/about-hero.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-page h1 {
+    font-size: 2rem;
+    padding: 2em 0 1em 0;
+}
+
+.about-page p {
+    line-height: 1.5em;
+}
+
+.about-page .explore-card {
+    background: #FFCC8D;
+    border-radius: 5px;
+    padding: 2em;
+    margin: 1.5em 0;
+}
+
+.explore-card h2 {
+    margin-bottom: 2em;
+}
+
+.explore-card .explore-btn {
+    text-decoration: none;
+    background: #161616;
+    color: #FFFFFF;
+    padding: 0.75em 1.25em;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+}
 
 /* Footer */
 footer {
