@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
-import { Link, NavLink, useSearchParams } from "react-router-dom";
-import { getVans } from "../../api";
+import { Link, NavLink, useLocation, useSearchParams } from "react-router-dom";
+import { getVans } from "../../../api";
 
 export default function Vans() {
     const [vans, setVans] = useState([])
     const [search, setSearch] = useSearchParams()
     const [loading, setLoading] = useState(false)
     const [error, setError] = useState(false)
+    const locaion = useLocation()
+    console.log(locaion)
     const type = search.get('type')
 
     useEffect(() => {
@@ -54,27 +56,34 @@ export default function Vans() {
     }
 
     if (error) {
-        return <main className="loading">
-            <h1>Sorry, there is error.</h1>
-        </main>
+        return (
+            <main className="loading">
+                <h1>Sorry, there is error.</h1>
+            </main>
+        )
     }
 
     const vansEls = displayedVans.map(van => {
-        return <div key={van.id} className="van">
-            <img src={van.imageUrl} />
-            <div className="van-info">
-                <div>
-                    <h3 className="name">{van.name}</h3>
-                    <span className={`van-type ${van.type}`}>
-                        {van.type.charAt(0).toUpperCase() + van.type.slice(1)}
-                    </span>
+
+        return (
+            <Link state={{ from: locaion.pathname + locaion.search, type: type }} className="van-detail-link" to={`${van.id}`}>
+                <div key={van.id} className="van">
+                    <img src={van.imageUrl} />
+                    <div className="van-info">
+                        <div>
+                            <h3 className="name">{van.name}</h3>
+                            <span className={`van-type ${van.type}`}>
+                                {van.type.charAt(0).toUpperCase() + van.type.slice(1)}
+                            </span>
+                        </div>
+                        <div>
+                            <span className="price">${van.price}</span>
+                            <span className="per-day">/day</span>
+                        </div>
+                    </div>
                 </div>
-                <div>
-                    <span className="price">${van.price}</span>
-                    <span className="per-day">/day</span>
-                </div>
-            </div>
-        </div>
+            </Link >
+        )
     })
 
     return (
