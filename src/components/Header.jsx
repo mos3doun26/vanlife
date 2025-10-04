@@ -1,13 +1,27 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 export default function Header() {
+    const activeStyle = {
+        borderBottom: "3px solid",
+        fontWeight: "600",
+        color: "#161616"
+    }
     return (
         <header>
             <Link to="/" className="logo">#VANLIFE</Link>
             <nav>
-                <Link to="/host">Host</Link>
-                <Link to="/vans">Vans</Link>
-                <Link to="/about">About</Link>
+                <NavLink
+                    to="/host"
+                    style={({ isActive }) => isActive ? activeStyle : null}
+                >Host</NavLink>
+                <NavLink
+                    to="/vans"
+                    style={({ isActive }) => isActive ? activeStyle : null}
+                >Vans</NavLink>
+                <NavLink
+                    to="/about"
+                    style={({ isActive }) => isActive ? activeStyle : null}
+                >About</NavLink>
             </nav>
         </header>
     )
