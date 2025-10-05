@@ -434,13 +434,17 @@ header nav a {
 }
 
 /* van hot details */
+.host-van-detail-page {
+    background: #FFFFFF;
+    padding: 1em 1.5em;
+    margin: 2em 0;
+
+}
+
 .host-van-detail {
     display: flex;
     align-items: center;
     gap: 1.5em;
-    background: #FFFFFF;
-    padding: 1em 1.5em;
-    margin: 2em 0;
 }
 
 .host-van-detail .van-info {
@@ -454,6 +458,33 @@ header nav a {
     border-radius: 5px;
 }
 
+.host-van-detail-page nav {
+    padding: 1.5em 0;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.details p {
+    line-height: 1.5rem;
+}
+
+.pricing .price {
+    font-weight: 500;
+    font-size: 1.7rem;
+}
+
+.photos img {
+    width: 100px;
+    border-radius: 5px;
+}
 
 /* Footer */
 footer {

@@ -13,7 +13,9 @@ import Income from './pages/host/Income'
 import HostVans from './pages/host/HostVans'
 import Reviews from './pages/host/Reviews'
 import VanHostDetail from './pages/host/VanHostDetail'
-
+import Details from './pages/host/Details'
+import Pricing from './pages/host/Pricing'
+import Photos from './pages/host/Photos'
 function App() {
 
   return (
@@ -31,7 +33,11 @@ function App() {
             <Route index element={<Dashboard />} />
             <Route path='income' element={<Income />} />
             <Route path='vans' element={<HostVans />} />
-            <Route path='vans/:id' element={<VanHostDetail />} />
+            <Route path='vans/:id' element={<VanHostDetail />} >
+              <Route index element={<Details />} />
+              <Route path='pricing' element={<Pricing />} />
+              <Route path='photos' element={<Photos />} />
+            </Route>
             <Route path='reviews' element={<Reviews />} />
           </Route>
         </Route>
