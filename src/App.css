@@ -263,6 +263,7 @@ header nav a {
     display: flex;
     align-items: center;
     gap: 0.5em;
+    margin-top: 2em;
 }
 
 .van-detail {
@@ -420,8 +421,37 @@ header nav a {
     font-weight: 600;
 }
 
-.listed-host-vans a {
+.listed-host-vans .edit-van {
     margin-left: auto;
+}
+
+.host-vans-section {
+    padding-top: 2em;
+}
+
+.host-vans-section .van-name {
+    color: #000000;
+}
+
+/* van hot details */
+.host-van-detail {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    background: #FFFFFF;
+    padding: 1em 1.5em;
+    margin: 2em 0;
+}
+
+.host-van-detail .van-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+}
+
+.host-van-detail img {
+    width: 140px;
+    border-radius: 5px;
 }
 
 

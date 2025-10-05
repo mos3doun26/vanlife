@@ -12,7 +12,7 @@ export default function Dashboard() {
                     <span className="van-name">{van.name}</span>
                     <span>${van.price}/day</span>
                 </div>
-                <Link to={`vans/${van.id}`}>Edit</Link>
+                <Link to={`vans/${van.id}`} className="edit-van">Edit</Link>
             </div>
         )
     })
@@ -39,7 +39,7 @@ export default function Dashboard() {
                     <span className="score">5.0</span>
                     <span>/5</span>
                 </div>
-                <Link to='reviews' >Details</Link>
+                <Link to='reviews' className="reviews">Details</Link>
             </div>
 
             <div className="listed-host-vans">
