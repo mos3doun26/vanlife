@@ -60,6 +60,11 @@ header nav a {
     font-weight: 600;
 }
 
+nav a:hover {
+    border-bottom: 3px solid;
+    font-weight: 600;
+}
+
 /* Home page */
 .home-page {
     height: calc(100vh - 175px);
@@ -486,7 +491,8 @@ header nav a {
     border-radius: 5px;
 }
 
-.income-page {
+.income-page,
+.reviews-page {
     margin: 2em 0;
     display: flex;
     flex-direction: column;
@@ -528,6 +534,45 @@ header nav a {
 
 .trans .amount {
     font-size: 2rem;
+    font-weight: 600;
+}
+
+/* Reviews Page */
+.reviews-page {
+    gap: 2em;
+}
+
+.reviews-page .intro {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+}
+
+.reviews-page img {
+    width: 80%;
+}
+
+.reviews {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.review {
+    border-bottom: 2px solid #C7C7C7;
+    padding-bottom: 2em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.review p {
+    line-height: 1.5rem;
+}
+
+.review-date {
+    color: #8C8C8C;
+    margin-left: 0.5em;
     font-weight: 600;
 }
 
