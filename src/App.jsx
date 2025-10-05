@@ -7,6 +7,11 @@ import Footer from './components/Footer'
 import About from './pages/About'
 import Vans from './pages/vans/Vans'
 import VanDetail from './pages/vans/VanDetail'
+import HostLayout from './components/HostLayout'
+import Dashboard from './pages/host/Dashboard'
+import Income from './pages/host/Income'
+import HostVans from './pages/host/HostVans'
+import Reviews from './pages/host/Reviews'
 
 function App() {
 
@@ -20,6 +25,12 @@ function App() {
           <Route path='vans' >
             <Route index element={<Vans />} />
             <Route path=':id' element={<VanDetail />} />
+          </Route>
+          <Route path='host' element={<HostLayout />}>
+            <Route index element={<Dashboard />} />
+            <Route path='income' element={<Income />} />
+            <Route path='vans' element={<HostVans />} />
+            <Route path='reviews' element={<Reviews />} />
           </Route>
         </Route>
       </Routes>

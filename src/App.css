@@ -314,6 +314,117 @@ header nav a {
     padding: 0.9em;
 }
 
+/* Host page */
+.host-page .container {
+    padding: 1em 0;
+}
+
+.host-page nav {
+    display: flex;
+    gap: 1em;
+}
+
+.host-page a {
+    text-decoration: none;
+    color: #4D4D4D;
+}
+
+.dashboard {
+    padding: 2em 0;
+}
+
+.dashboard>div {
+    padding: 1.5em 1.25em;
+}
+
+.dashboard .income-section {
+    background: #FFEAD0;
+}
+
+.month-income {
+    display: flex;
+    justify-content: space-between;
+    padding: 1em 0;
+}
+
+.income-section .income {
+    font-size: 3.25rem;
+    font-weight: 800;
+}
+
+.month-income .thirty-days {
+    text-decoration: underline;
+    font-weight: 800;
+}
+
+.reviews-section {
+    background: #FFDDB2;
+    height: 120px;
+    display: flex;
+    align-items: center;
+}
+
+.reviews-section .host-review-score {
+    margin-left: 1em;
+    display: flex;
+    align-items: center;
+    font-size: 1.25rem;
+}
+
+.reviews-section svg {
+    color: #FF8C38;
+    margin-right: 0.25em;
+}
+
+.host-review-score .score {
+    font-weight: 700;
+}
+
+.reviews-section a {
+    margin-left: auto;
+}
+
+.listed-host-vans {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.listed-host-vans .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.listed-host-vans .van {
+    display: flex;
+    align-items: center;
+    background: #FFFFFF;
+    padding: 1em 1.5em;
+}
+
+.listed-host-vans .van img {
+    width: 80px;
+    border-radius: 5px;
+}
+
+.listed-host-vans .van>div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    margin-left: 1em;
+}
+
+.listed-host-vans .van .van-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.listed-host-vans a {
+    margin-left: auto;
+}
+
+
 /* Footer */
 footer {
     background: #252525;
