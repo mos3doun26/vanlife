@@ -17,6 +17,7 @@ import Details from './pages/host/Details'
 import Pricing from './pages/host/Pricing'
 import Photos from './pages/host/Photos'
 import NotFound from './components/NotFound'
+import Login from './pages/Login'
 function App() {
 
   return (
@@ -41,6 +42,7 @@ function App() {
             </Route>
             <Route path='reviews' element={<Reviews />} />
           </Route>
+          <Route path='login' element={<Login />} />
           <Route path='*' element={<NotFound />} />
         </Route>
       </Routes>

@@ -576,7 +576,8 @@ nav a:hover {
     font-weight: 600;
 }
 
-.not-found {
+.not-found,
+.login-page {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -602,6 +603,43 @@ nav a:hover {
     border-radius: 5px;
 }
 
+/* Login page */
+.login-page .container {
+    text-align: center;
+}
+
+.login-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin: 2em 0;
+}
+
+.login-page form input {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 1em;
+    border-radius: 5px;
+    border: 1px solid #C7C7C7;
+    background: #FFFFFF;
+}
+
+.login-btn {
+    border: none;
+    font-family: inherit;
+    color: #FFFFFF;
+    background: #FF8C38;
+    padding: 1.25em;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 5px;
+}
+
+.create-new-account {
+    color: #FF8C38;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
 
 /* Footer */
 footer {
