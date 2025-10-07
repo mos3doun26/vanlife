@@ -18,11 +18,19 @@ import Pricing from './pages/host/Pricing'
 import Photos from './pages/host/Photos'
 import NotFound from './components/NotFound'
 import Login from './pages/Login'
+import { useEffect, useState } from 'react'
+import AuthLayout from './components/AuthLayout'
+
 function App() {
+  const [loggedIn, setLoggedIn] = useState(JSON.parse(localStorage.getItem('loggedin')) || false)
+
+  useEffect(() => {
+    localStorage.setItem("loggedin", JSON.stringify(loggedIn))
+  }, [loggedIn])
 
   return (
     <BrowserRouter>
-      <Header />
+      <Header loggedIn={loggedIn} setLoggedIn={setLoggedIn} />
       <Routes>
         <Route path='/' >
           <Route index element={<Home />} />
@@ -31,18 +39,20 @@ function App() {
             <Route index element={<Vans />} />
             <Route path=':id' element={<VanDetail />} />
           </Route>
-          <Route path='host' element={<HostLayout />}>
-            <Route index element={<Dashboard />} />
-            <Route path='income' element={<Income />} />
-            <Route path='vans' element={<HostVans />} />
-            <Route path='vans/:id' element={<VanHostDetail />} >
-              <Route index element={<Details />} />
-              <Route path='pricing' element={<Pricing />} />
-              <Route path='photos' element={<Photos />} />
+          <Route element={<AuthLayout loggedIn={loggedIn} />} >
+            <Route path='host' element={<HostLayout />}>
+              <Route index element={<Dashboard />} />
+              <Route path='income' element={<Income />} />
+              <Route path='vans' element={<HostVans />} />
+              <Route path='vans/:id' element={<VanHostDetail />} >
+                <Route index element={<Details />} />
+                <Route path='pricing' element={<Pricing />} />
+                <Route path='photos' element={<Photos />} />
+              </Route>
+              <Route path='reviews' element={<Reviews />} />
             </Route>
-            <Route path='reviews' element={<Reviews />} />
           </Route>
-          <Route path='login' element={<Login />} />
+          <Route path='login' element={<Login setLoggedIn={setLoggedIn} />} />
           <Route path='*' element={<NotFound />} />
         </Route>
       </Routes>
